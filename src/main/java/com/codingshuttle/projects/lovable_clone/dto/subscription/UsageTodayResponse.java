@@ -1,9 +1,9 @@
 package com.codingshuttle.projects.lovable_clone.dto.subscription;
 
 public record UsageTodayResponse(
-        int tokenUsed,
-        int tokenLimit,
-        int previewRunning,
-        int previewList
+        Integer tokenUsed,
+        Integer tokenLimit,
+        Integer previewRunning,
+        Integer previewList
 ) {
 }
