@@ -22,10 +22,10 @@ public class User {
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     Long id;
 
-   String email;
+   String username;
    String passwordHash;
    String name;
-   String avatarUrl;
+
 
 
 
