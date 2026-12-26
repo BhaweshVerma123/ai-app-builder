@@ -18,4 +18,7 @@ spring:
         dialect: org.hibernate.dialect.PostgreSQLDialect
         format_sql: true
 
+jwt:
+  secret-key: anjjbkjjsns445smksdkkmmllldndssiknhdmmkabfnenk
+
 
